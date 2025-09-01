@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Order Info</title>
+    <script src="./scripts/app.js" defer></script>
+    <style>
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-bottom: 20px;
+      }
+      th,
+      td {
+        border: 1px solid #444;
+        padding: 8px 12px;
+        text-align: left;
+      }
+      th {
+        background-color: #f2f2f2;
+      }
+      h2 {
+        margin-top: 30px;
+      }
+    </style>
+  </head>
+  <body style="margin: 0 auto; max-width: 1280px; padding-inline: 20px">
+    <form
+      id="orderForm"
+      style="text-align: center; margin-top: 10px; font-size: 30px"
+    >
+      <input
+        type="text"
+        id="orderUID"
+        name="orderUID"
+        placeholder="Enter Order UID"
+        style="
+          margin-top: 10px;
+          font-size: 30px;
+          min-width: 700px;
+          text-align: center;
+        "
+      /><br />
+      <button style="margin-top: 10px; font-size: 30px; cursor: pointer">
+        Search
+      </button>
+    </form>
+
+    <div
+      id="timeRequest"
+      style="font-size: 25px; text-align: center; margin-top: 10px"
+    ></div>
+
+    <pre id="result"></pre>
+
+    <div id="orderContent">
+      <h2>Order Info</h2>
+      <table id="orderTable">
+        <tr>
+          <th>Order UID</th>
+          <td id="order-uid"></td>
+        </tr>
+        <tr>
+          <th>Track Number</th>
+          <td id="track-number"></td>
+        </tr>
+        <tr>
+          <th>Entry</th>
+          <td id="entry"></td>
+        </tr>
+        <tr>
+          <th>Locale</th>
+          <td id="locale"></td>
+        </tr>
+        <tr>
+          <th>Customer ID</th>
+          <td id="customer-id"></td>
+        </tr>
+        <tr>
+          <th>Delivery Service</th>
+          <td id="delivery-service"></td>
+        </tr>
+        <tr>
+          <th>Date Created</th>
+          <td id="date-created"></td>
+        </tr>
+      </table>
+
+      <h2>Delivery</h2>
+      <table id="deliveryTable">
+        <tr>
+          <th>Name</th>
+          <td id="delivery-name"></td>
+        </tr>
+        <tr>
+          <th>Phone</th>
+          <td id="delivery-phone"></td>
+        </tr>
+        <tr>
+          <th>Zip</th>
+          <td id="delivery-zip"></td>
+        </tr>
+        <tr>
+          <th>City</th>
+          <td id="delivery-city"></td>
+        </tr>
+        <tr>
+          <th>Address</th>
+          <td id="delivery-address"></td>
+        </tr>
+        <tr>
+          <th>Region</th>
+          <td id="delivery-region"></td>
+        </tr>
+        <tr>
+          <th>Email</th>
+          <td id="delivery-email"></td>
+        </tr>
+      </table>
+
+      <h2>Payment</h2>
+      <table id="paymentTable">
+        <tr>
+          <th>Transaction</th>
+          <td id="payment-transaction"></td>
+        </tr>
+        <tr>
+          <th>Currency</th>
+          <td id="payment-currency"></td>
+        </tr>
+        <tr>
+          <th>Provider</th>
+          <td id="payment-provider"></td>
+        </tr>
+        <tr>
+          <th>Amount</th>
+          <td id="payment-amount"></td>
+        </tr>
+        <tr>
+          <th>Bank</th>
+          <td id="payment-bank"></td>
+        </tr>
+        <tr>
+          <th>Delivery Cost</th>
+          <td id="payment-delivery-cost"></td>
+        </tr>
+        <tr>
+          <th>Goods Total</th>
+          <td id="payment-goods-total"></td>
+        </tr>
+        <tr>
+          <th>Custom Fee</th>
+          <td id="payment-custom-fee"></td>
+        </tr>
+      </table>
+
+      <h2>Items</h2>
+      <table id="itemsTable">
+        <thead>
+          <tr>
+            <th>Chrt ID</th>
+            <th>Track Number</th>
+            <th>Price</th>
+            <th>RID</th>
+            <th>Name</th>
+            <th>Sale</th>
+            <th>Size</th>
+            <th>Total Price</th>
+            <th>NM ID</th>
+            <th>Brand</th>
+            <th>Status</th>
+          </tr>
+        </thead>
+        <tbody id="itemsTableBody"></tbody>
+      </table>
+    </div>
+  </body>
+</html>
